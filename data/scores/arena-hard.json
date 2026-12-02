@@ -6,9 +6,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 80.75,
@@ -24,9 +24,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 77.25,
@@ -42,9 +42,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 77.42,
@@ -60,9 +60,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 72.66,
@@ -78,9 +78,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 61.43,
@@ -96,9 +96,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 59.82,
@@ -114,9 +114,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 57.56,
@@ -132,9 +132,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 55.11,
@@ -150,9 +150,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 52.85,
@@ -168,9 +168,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 44.57,
@@ -186,9 +186,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 44.12,
@@ -204,9 +204,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 43.84,
@@ -222,9 +222,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 39.57,
@@ -240,9 +240,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 31.26,
@@ -258,9 +258,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 21.38,
@@ -276,9 +276,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 21.67,
@@ -294,9 +294,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 20.75,
@@ -312,9 +312,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 19.71,
@@ -330,9 +330,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 18.82,
@@ -348,9 +348,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 11.23,
@@ -366,9 +366,9 @@
     "config": "default",
     "source": {
       "kind": "github_repo",
-      "url": "https://raw.githubusercontent.com/lmarena/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
+      "url": "https://raw.githubusercontent.com/Arena-OSS/arena-hard-auto/main/leaderboard/arena_hard_leaderboard_20240731.csv",
       "ref": "arena_hard_leaderboard_20240731.csv",
-      "fetched_at": "2026-11-02T02:29:31.347Z"
+      "fetched_at": "2026-12-02T05:30:38.398Z"
     },
     "extra": {
       "ci_lo": 10.61,
